@@ -1,7 +1,4 @@
-# Medium_Enterprise_Network_Project
-Enterprise network simulation in Cisco Packet Tracer featuring a Layer 3 Core Switch (SVIs) for Inter-VLAN routing across IT, HR &amp; Management, centralized DHCP Relay, an Edge Router (routed port &amp; default route), and Layer 2 hardening with Port Security (Sticky MAC), STP PortFast &amp; BPDU Guard.
 # Medium Enterprise Network Design & Security
-
 An intermediate enterprise network simulation built in **Cisco Packet Tracer**, upgraded from a basic Router-on-a-Stick topology to a scalable **Layer 3 Core Switch** architecture with centralized DHCP services, Edge Router integration, and Layer 2 port hardening.
 
 ## Topology & Devices
