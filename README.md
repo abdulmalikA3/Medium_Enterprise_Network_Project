@@ -2,6 +2,7 @@
 An intermediate enterprise network simulation built in **Cisco Packet Tracer**, upgraded from a basic Router-on-a-Stick topology to a scalable **Layer 3 Core Switch** architecture with centralized DHCP services, Edge Router integration, and Layer 2 port hardening.
 
 ## Topology & Devices
+![Network Topology](Network_Topology.png)
 - **Core Switch:** Cisco Catalyst `3560-24PS` (`Core-Switch`)
 - **Access Switch:** Cisco Catalyst `2960-24TT` (`S1`)
 - **Edge Router:** Cisco `2911` (`R1`)
